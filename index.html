@@ -4,7 +4,7 @@
 <style>
 *{box-sizing:border-box;margin:0}body{font-family:"Noto Sans Myanmar","Pyidaungsu",sans-serif;color:#0b3d36;background:#f4faf7;line-height:1.65}
 a{color:#146b5e}header{position:sticky;top:0;z-index:9;background:rgba(244,250,247,.95);backdrop-filter:blur(8px);border-bottom:1px solid #cde8dc}
-.nav{max-width:1180px;margin:auto;display:flex;align-items:center;gap:28px;padding:14px 20px}.logo{font-size:28px;font-weight:800;letter-spacing:3px}.logo small{display:block;font-size:9px;letter-spacing:4px;color:#c6a15b}
+.nav{max-width:1180px;margin:auto;display:flex;align-items:center;gap:28px;padding:14px 20px}.logo img{height:52px;display:block}footer .logo img{height:72px;margin:auto}
 nav{margin-left:auto;display:flex;gap:22px}nav a{text-decoration:none;font-weight:600;font-size:14px}.btn{background:#0b3d36;color:#fff!important;padding:10px 20px;border-radius:99px;text-decoration:none;font-weight:700}
 .hero{background:linear-gradient(120deg,#e7f5ef 55%,#cde8dc);overflow:hidden}.hero-in{max-width:1180px;margin:auto;padding:70px 20px 60px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
 .eyebrow{color:#c6a15b;font-weight:800;letter-spacing:2px;font-size:13px}h1{font-size:52px;line-height:1.25;margin:14px 0}h1 em{color:#146b5e;font-style:normal}
@@ -17,7 +17,19 @@ h2{font-size:36px;text-align:center;margin:8px 0 10px}.sub{text-align:center;col
 .about{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}.about img{width:100%;border-radius:24px;aspect-ratio:4/3.4;object-fit:cover}
 .about h2,.about .sec-k{text-align:left}.feat{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}.feat div{background:#fff;border:1px solid #cde8dc;border-radius:16px;padding:18px}.feat b{color:#146b5e}
 .chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:30px}.chip{border:1px solid #9fd3bf;background:#fff;color:#0b3d36;padding:8px 16px;border-radius:99px;cursor:pointer;font-family:inherit;font-weight:600}.chip.on{background:#0b3d36;color:#fff}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.card{background:#fff;border:1px solid #cde8dc;border-radius:20px;overflow:hidden}.card img{width:100%;aspect-ratio:1;object-fit:cover}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.card{background:#fff;border:1px solid #cde8dc;border-radius:20px;overflow:hidden;transition:transform .35s ease,box-shadow .35s ease}
+.card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(11,61,54,.18)}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .6s ease}
+.card:hover img{transform:scale(1.08)}
+.hero img,.about img{transition:transform .6s ease,box-shadow .6s ease}
+.hero img:hover,.about img:hover{transform:scale(1.02);box-shadow:0 30px 60px rgba(11,61,54,.28)}
+.btn,.btn2,.chip,.float{transition:all .3s ease}
+.btn:hover,.float:hover{background:#146b5e;transform:translateY(-2px)}
+.btn2:hover{background:#0b3d36;color:#fff}
+.chip:hover{background:#cde8dc}
+.step,.feat div,.contact>div{transition:transform .35s ease,box-shadow .35s ease}
+.step:hover,.feat div:hover,.contact>div:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(11,61,54,.14)}
+nav a:hover{color:#c6a15b}
 .cb{padding:18px}.cb span{font-size:11px;color:#c6a15b;font-weight:800;letter-spacing:1px;text-transform:uppercase}.cb h3{font-size:17px;margin:5px 0}.cb p{font-size:13px;color:#4a5a55}.cb a{font-size:13px;font-weight:700;text-decoration:none;display:inline-block;margin-top:10px}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{background:#fff;border:1px solid #cde8dc;border-radius:20px;padding:30px}.step i{font-style:normal;background:#e7f5ef;color:#146b5e;font-weight:800;border-radius:50%;width:46px;height:46px;display:flex;align-items:center;justify-content:center;font-size:19px;margin-bottom:16px}
 .step p{color:#4a5a55;font-size:14px}
@@ -27,7 +39,7 @@ footer{background:#072a25;color:#cde8dc;margin-top:80px;padding:44px 20px;text-a
 .float{position:fixed;right:18px;bottom:18px;background:#146b5e;color:#fff;padding:14px 22px;border-radius:99px;text-decoration:none;font-weight:800;box-shadow:0 10px 28px rgba(0,0,0,.25);z-index:9}
 @media(max-width:900px){nav a:not(.btn){display:none}h1{font-size:36px}.hero-in,.about,.contact{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.steps,.why,.stats-in{grid-template-columns:1fr}.why{padding:32px}}
 </style></head><body>
-<header><div class="nav"><div class="logo">GLAM<small>BEAUTY CLINIC</small></div><nav><a href="#about">About</a><a href="#treatments">Treatments</a><a href="#expect">What to Expect</a><a href="#contact">Contact</a><a class="btn" href="https://m.me/GlamClinicYgn" target="_blank">Book Now</a></nav></div></header>
+<header><div class="nav"><div class="logo"><img src="images/glam-logo.png" alt="GLAM Beauty Clinic"></div><nav><a href="#about">About</a><a href="#treatments">Treatments</a><a href="#expect">What to Expect</a><a href="#contact">Contact</a><a class="btn" href="https://m.me/GlamClinicYgn" target="_blank">Book Now</a></nav></div></header>
 <div class="hero"><div class="hero-in"><div><div class="eyebrow">DOCTOR-LED AESTHETIC CLINIC · YANGON</div>
 <h1>Anti-Aging Injection<br>ဆိုရင် <em>GLAM</em></h1>
 <p>မသိသာဘဲ နုပျိုလာတယ် — Doctor-led ကုသမှုများ၊ Injection + Device ပေါင်းစပ် Protocol များနဲ့ သဘာဝအတိုင်း နုပျိုလှပတဲ့ Result ကို ဖန်တီးပေးပါတယ်။</p>
@@ -69,7 +81,7 @@ footer{background:#072a25;color:#cde8dc;margin-top:80px;padding:44px 20px;text-a
 <p style="margin-top:14px"><a class="btn" href="https://m.me/GlamClinicYgn" target="_blank">Messenger</a> <a class="btn2" href="https://www.facebook.com/GlamClinicYgn" target="_blank">Facebook Page</a></p></div>
 </div></section>
 
-<footer><div class="logo">GLAM<small>BEAUTY CLINIC</small></div>
+<footer><div class="logo"><img src="images/glam-logo.png" alt="GLAM Beauty Clinic"></div>
 <p style="margin-top:14px;font-size:13px">Treatment Result သည် တစ်ဦးချင်းအလိုက် ကွာခြားနိုင်ပါသည်။ ကုသမှုမတိုင်မီ Doctor နှင့် တိုင်ပင်ပါ။</p>
 <p style="margin-top:8px;color:#e9d5ae">#GLAMAesthetique #glambeautyclinic #keepcalmandbeglam</p></footer>
 <a class="float" href="https://m.me/GlamClinicYgn" target="_blank">💬 Booking ယူရန်</a>
